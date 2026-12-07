@@ -97,7 +97,7 @@ export default function Home() {
   return (
     <main className="game">
       <aside className="panel">
-        <h1>Název hry</h1>
+        <h1>Geografická hra</h1>
 
         {!roundId ? (
           <button onClick={startRound}>Hrát</button>
