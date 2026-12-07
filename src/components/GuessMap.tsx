@@ -91,15 +91,27 @@ export default function GuessMap({
       if (cancelled || !container.current) return;
       mlRef.current = ml;
 
-      map = new ml.Map({
-        container: container.current,
-        style: createMapStyle(),
-        bounds: WORLD_VIEW,
-        fitBoundsOptions: { padding: 10 },
-        minZoom: 0.5,
-        attributionControl: false,
-        dragRotate: false,
-      });
+      // MapLibre v6 v bundleru (Next.js) potřebuje explicitně adresu workeru.
+      // Tohle nahrazuje starý hack s prázdným Blob workerem.
+      ml.setWorkerUrl(
+        new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).toString()
+      );
+
+      try {
+        map = new ml.Map({
+          container: container.current,
+          style: createMapStyle(),
+          bounds: WORLD_VIEW,
+          fitBoundsOptions: { padding: 10 },
+          minZoom: 0.5,
+          attributionControl: false,
+          dragRotate: false,
+        });
+      } catch (err) {
+        // v6 vyžaduje WebGL2; bez něj konstruktor vyhodí chybu
+        console.error("Mapu se nepodařilo vytvořit:", err);
+        return;
+      }
       map.touchZoomRotate.disableRotation();
       mapRef.current = map;
       const m = map;
