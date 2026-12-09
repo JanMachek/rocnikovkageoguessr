@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cesko",
+    "type": "country",
+    "name": "Česko",
+    "country": "Česko",
+    "countryCode": "CZE",
+    "lat": 49.8175,
+    "lng": 15.473,
+    "difficulty": "easy",
+    "clues": [
+      { "level": 1, "text": "Vnitrozemský stát s pahorkatinami, lesy a hrady téměř na každém kopci." },
+      { "level": 2, "text": "Mírné pásmo se čtyřmi ročními obdobími. Auta jezdí vpravo." },
+      { "level": 3, "text": "Jazyk: čeština (latinka s háčky a čárkami). Měna: koruna. Vlajka je bílo-červená s modrým klínem." },
+      { "level": 4, "text": "Evropa, přibližně 10,9 milionu obyvatel, hlavní město Praha." }
+    ]
+  },
+  {
+    "id": "japonsko",
+    "type": "country",
+    "name": "Japonsko",
+    "country": "Japonsko",
+    "countryCode": "JPN",
+    "lat": 36.2048,
+    "lng": 138.2529,
+    "difficulty": "easy",
+    "clues": [
+      { "level": 1, "text": "Ostrovní stát s horami a sopkami, kde pobřeží často ohrožují zemětřesení a vlny tsunami." },
+      { "level": 2, "text": "Vlhké mírné až subtropické klima s monzuny. Auta jezdí vlevo." },
+      { "level": 3, "text": "Jazyk: japonština (písmo kandži a kana). Měna: jen. Vlajka je bílá s červeným kruhem." },
+      { "level": 4, "text": "Asie, přibližně 124 milionů obyvatel, hlavní město Tokio." }
+    ]
+  },
+  {
+    "id": "brazilie",
+    "type": "country",
+    "name": "Brazílie",
+    "country": "Brazílie",
+    "countryCode": "BRA",
+    "lat": -14.235,
+    "lng": -51.9253,
+    "difficulty": "medium",
+    "clues": [
+      { "level": 1, "text": "Obrovská země, kterou protéká jedna z nejdelších řek světa a roste v ní největší tropický prales." },
+      { "level": 2, "text": "Většinou tropické klima, na jihu mírnější. Auta jezdí vpravo." },
+      { "level": 3, "text": "Jazyk: portugalština. Měna: real. Vlajka je zelená se žlutým kosočtvercem a modrou koulí." },
+      { "level": 4, "text": "Jižní Amerika, přibližně 212 milionů obyvatel, hlavní město Brasília." }
+    ]
+  }
+]

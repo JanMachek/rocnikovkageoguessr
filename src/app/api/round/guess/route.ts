@@ -37,8 +37,10 @@ export async function POST(req: Request) {
     cluesUsed,
     answer: {
       id: place.id,
+      type: place.type,
       name: place.name,
       country: place.country,
+      countryCode: place.countryCode,
       lat: place.lat,
       lng: place.lng,
     },
