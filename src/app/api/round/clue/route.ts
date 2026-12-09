@@ -1,6 +1,7 @@
 import { asc, eq } from "drizzle-orm";
 import { db } from "@/db";
 import { clues, rounds } from "@/db/schema";
+import { toClue } from "@/lib/clues";
 import { cluesUnlocked } from "@/lib/geo";
 
 export async function POST(req: Request) {
@@ -14,14 +15,18 @@ export async function POST(req: Request) {
 
   const unlocked = cluesUnlocked(Date.now() - round.startedAt + 1000);
   const list = db
-    .select({ level: clues.level, text: clues.text, image: clues.image })
+    .select({
+      level: clues.level,
+      text: clues.text,
+      mediaType: clues.mediaType,
+      mediaUrl: clues.mediaUrl,
+      mediaCredit: clues.mediaCredit,
+    })
     .from(clues)
     .where(eq(clues.placeId, round.placeId))
     .orderBy(asc(clues.level))
     .limit(unlocked)
     .all();
 
-  return Response.json({
-    clues: list.map((c) => ({ ...c, image: c.image ?? undefined })),
-  });
+  return Response.json({ clues: list.map(toClue) });
 }
