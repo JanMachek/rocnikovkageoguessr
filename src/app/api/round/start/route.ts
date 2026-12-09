@@ -1,17 +1,24 @@
 import { randomUUID } from "crypto";
-import { asc, eq, lt, notInArray, sql } from "drizzle-orm";
+import { and, asc, eq, lt, notInArray, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { clues, places, rounds } from "@/db/schema";
+import { toClue } from "@/lib/clues";
+import type { PlaceType } from "@/lib/types";
 
 // Nedohraná kola starší než hodina se smažou
 const ROUND_TTL_MS = 60 * 60 * 1000;
 
-function randomPlaceId(exclude: string[]): string | undefined {
+function randomPlaceId(type: PlaceType, exclude: string[]): string | undefined {
   const pick = (useExclude: boolean) =>
     db
       .select({ id: places.id })
       .from(places)
-      .where(useExclude && exclude.length ? notInArray(places.id, exclude) : undefined)
+      .where(
+        and(
+          eq(places.type, type),
+          useExclude && exclude.length ? notInArray(places.id, exclude) : undefined,
+        ),
+      )
       .orderBy(sql`random()`)
       .limit(1)
       .get()?.id;
@@ -25,14 +32,25 @@ export async function POST(req: Request) {
   const exclude: string[] = Array.isArray(body.exclude)
     ? body.exclude.filter((x: unknown): x is string => typeof x === "string")
     : [];
+  // "city" (výchozí) nebo "country"
+  const type: PlaceType = body.type === "country" ? "country" : "city";
 
-  const placeId = randomPlaceId(exclude);
+  const placeId = randomPlaceId(type, exclude);
   if (!placeId) {
-    return Response.json({ error: "V databázi nejsou žádná místa" }, { status: 500 });
+    return Response.json(
+      { error: "V databázi nejsou žádná místa pro tento režim" },
+      { status: 404 },
+    );
   }
 
   const firstClue = db
-    .select({ level: clues.level, text: clues.text, image: clues.image })
+    .select({
+      level: clues.level,
+      text: clues.text,
+      mediaType: clues.mediaType,
+      mediaUrl: clues.mediaUrl,
+      mediaCredit: clues.mediaCredit,
+    })
     .from(clues)
     .where(eq(clues.placeId, placeId))
     .orderBy(asc(clues.level))
@@ -45,8 +63,5 @@ export async function POST(req: Request) {
   const roundId = randomUUID();
   db.insert(rounds).values({ id: roundId, placeId, startedAt: now }).run();
 
-  return Response.json({
-    roundId,
-    clue: firstClue && { ...firstClue, image: firstClue.image ?? undefined },
-  });
+  return Response.json({ roundId, type, clue: firstClue && toClue(firstClue) });
 }
