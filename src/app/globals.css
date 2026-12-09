@@ -8,6 +8,11 @@ html, body { margin: 0; height: 100%; font-family: system-ui, sans-serif; }
 .meta { font-weight: 600; margin-bottom: 1rem; }
 .clues { padding-left: 1.2rem; display: grid; gap: .75rem; }
 .clues img { max-width: 100%; display: block; margin-bottom: .4rem; border-radius: 6px; }
+.clues audio { width: 100%; display: block; margin-bottom: .4rem; }
+.credit { display: block; margin-top: .25rem; font-size: .75rem; color: #64748b; }
+
+.modes { display: flex; gap: .5rem; }
+.error { padding: .6rem .8rem; border-radius: 8px; background: #fef2f2; color: #b91c1c; }
 
 button { padding: .6rem 1rem; border: 0; border-radius: 8px; background: #2563eb; color: #fff; font-size: 1rem; cursor: pointer; }
 button:disabled { background: #94a3b8; cursor: not-allowed; }
