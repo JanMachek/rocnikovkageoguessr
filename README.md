@@ -19,4 +19,4 @@ Kolo trvá 90 sekund. Na začátku hráč vidí první indicii a každých 15 se
 - ESLint
 
 
-autoři: Jan Machek, Antonín Kořen, Václav Císař
+autoři: Jan Machek, Antonín Kořen, Václav Císař - 3.F
