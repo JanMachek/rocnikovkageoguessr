@@ -59,6 +59,7 @@ export function loadPlaces(): LoadResult {
       }
       for (const c of clues) {
         if (!isStr(c?.text)) err(`indicie ${c?.level}: chybí text`);
+        else if (c.text.includes("DOPLNIT")) err(`indicie ${c?.level}: text obsahuje DOPLNIT, je potřeba ho dopsat`);
         const hasUrl = c?.mediaUrl !== undefined;
         if (hasUrl !== (c?.mediaType !== undefined)) err(`indicie ${c?.level}: mediaType a mediaUrl musí být vyplněné obě, nebo žádná`);
         if (c?.mediaType !== undefined && c.mediaType !== "image" && c.mediaType !== "audio") {

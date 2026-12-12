@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "afghanistan",
+    "type": "country",
+    "name": "Afghánistán",
+    "country": "Afghánistán",
+    "countryCode": "AFG",
+    "lat": 33,
+    "lng": 66,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: uzbečtina, turkmenština, arabština, balúčština, pašájština, paštština, nuristánština, darijština, pamírské jazyky. Měna: afghánský afghání. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 41,5 mil. obyvatel, hlavní město Kábul."
+      }
+    ]
+  },
+  {
+    "id": "armenie",
+    "type": "country",
+    "name": "Arménie",
+    "country": "Arménie",
+    "countryCode": "ARM",
+    "lat": 40.3833,
+    "lng": 44.95,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arménština. Měna: arménský dram. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 2,9 mil. obyvatel, hlavní město Jerevan."
+      }
+    ]
+  },
+  {
+    "id": "azerbajdzan",
+    "type": "country",
+    "name": "Ázerbájdžán",
+    "country": "Ázerbájdžán",
+    "countryCode": "AZE",
+    "lat": 40.3,
+    "lng": 47.7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: ázerbájdžánština, Azerbaijani Sign Language. Měna: Ázerbájdžánský manat. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 10,2 mil. obyvatel, hlavní město Baku."
+      }
+    ]
+  },
+  {
+    "id": "bahrajn",
+    "type": "country",
+    "name": "Bahrajn",
+    "country": "Bahrajn",
+    "countryCode": "BHR",
+    "lat": 26.0675,
+    "lng": 50.5511,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: Bahrajnský dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 2,7 mil. obyvatel, hlavní město Manáma."
+      }
+    ]
+  },
+  {
+    "id": "banglades",
+    "type": "country",
+    "name": "Bangladéš",
+    "country": "Bangladéš",
+    "countryCode": "BGD",
+    "lat": 24.0167,
+    "lng": 89.8667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: bengálština. Měna: Bangladéšská taka. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 176 mil. obyvatel, hlavní město Dháka."
+      }
+    ]
+  },
+  {
+    "id": "bhutan",
+    "type": "country",
+    "name": "Bhútán",
+    "country": "Bhútán",
+    "countryCode": "BTN",
+    "lat": 27.45,
+    "lng": 90.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: Dzongkä. Měna: Bhútánský ngultrum. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 797 tis. obyvatel, hlavní město Thimphu."
+      }
+    ]
+  },
+  {
+    "id": "brunej",
+    "type": "country",
+    "name": "Brunej",
+    "country": "Brunej",
+    "countryCode": "BRN",
+    "lat": 4.4,
+    "lng": 114.5667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: britská angličtina, malajština. Měna: Brunejský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 459 tis. obyvatel, hlavní město Bandar Seri Begawan."
+      }
+    ]
+  },
+  {
+    "id": "cina",
+    "type": "country",
+    "name": "Čína",
+    "country": "Čína",
+    "countryCode": "CHN",
+    "lat": 35.8447,
+    "lng": 103.4519,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: Putonghua. Měna: čínský jüan. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 1405 mil. obyvatel, hlavní město Peking."
+      }
+    ]
+  },
+  {
+    "id": "filipiny",
+    "type": "country",
+    "name": "Filipíny",
+    "country": "Filipíny",
+    "countryCode": "PHL",
+    "lat": 12,
+    "lng": 123,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, filipínština, Taglish. Měna: filipínské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 113 mil. obyvatel, hlavní město Manila."
+      }
+    ]
+  },
+  {
+    "id": "indie",
+    "type": "country",
+    "name": "Indie",
+    "country": "Indie",
+    "countryCode": "IND",
+    "lat": 22.8,
+    "lng": 83,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: hindština, angličtina. Měna: indická rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 1326 mil. obyvatel, hlavní město Nové Dillí."
+      }
+    ]
+  },
+  {
+    "id": "indonesie",
+    "type": "country",
+    "name": "Indonésie",
+    "country": "Indonésie",
+    "countryCode": "IDN",
+    "lat": -2,
+    "lng": 118,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: indonéština. Měna: Indonéská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 275 mil. obyvatel, hlavní město Jakarta."
+      }
+    ]
+  },
+  {
+    "id": "irak",
+    "type": "country",
+    "name": "Irák",
+    "country": "Irák",
+    "countryCode": "IRQ",
+    "lat": 33,
+    "lng": 43,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština, kurdština. Měna: irácký dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 43,5 mil. obyvatel, hlavní město Bagdád."
+      }
+    ]
+  },
+  {
+    "id": "iran",
+    "type": "country",
+    "name": "Írán",
+    "country": "Írán",
+    "countryCode": "IRN",
+    "lat": 32,
+    "lng": 53,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: perština. Měna: íránský rijál. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 92,4 mil. obyvatel, hlavní město Teherán."
+      }
+    ]
+  },
+  {
+    "id": "izrael",
+    "type": "country",
+    "name": "Izrael",
+    "country": "Izrael",
+    "countryCode": "ISR",
+    "lat": 31,
+    "lng": 35,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: hebrejština. Měna: nový izraelský šekel. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 9,8 mil. obyvatel, hlavní město Jeruzalém."
+      }
+    ]
+  },
+  {
+    "id": "japonsko",
+    "type": "country",
+    "name": "Japonsko",
+    "country": "Japonsko",
+    "countryCode": "JPN",
+    "lat": 35,
+    "lng": 136,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: japonština. Měna: japonský jen. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 124 mil. obyvatel, hlavní město Tokio."
+      }
+    ]
+  },
+  {
+    "id": "jemen",
+    "type": "country",
+    "name": "Jemen",
+    "country": "Jemen",
+    "countryCode": "YEM",
+    "lat": 15.5,
+    "lng": 48,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: jemenský rijál. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 34,4 mil. obyvatel, hlavní město Saná, Aden."
+      }
+    ]
+  },
+  {
+    "id": "jizni-korea",
+    "type": "country",
+    "name": "Jižní Korea",
+    "country": "Jižní Korea",
+    "countryCode": "KOR",
+    "lat": 36,
+    "lng": 128,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: korejština, Korean Sign Language. Měna: jihokorejský won, Korean mun. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 51,6 mil. obyvatel, hlavní město Soul."
+      }
+    ]
+  },
+  {
+    "id": "jordansko",
+    "type": "country",
+    "name": "Jordánsko",
+    "country": "Jordánsko",
+    "countryCode": "JOR",
+    "lat": 31.2,
+    "lng": 36.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: Jordánský dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 11,3 mil. obyvatel, hlavní město Ammán."
+      }
+    ]
+  },
+  {
+    "id": "kambodza",
+    "type": "country",
+    "name": "Kambodža",
+    "country": "Kambodža",
+    "countryCode": "KHM",
+    "lat": 12.5,
+    "lng": 105,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: khmerština. Měna: Kambodžský riel. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 17,4 mil. obyvatel, hlavní město Phnompenh."
+      }
+    ]
+  },
+  {
+    "id": "katar",
+    "type": "country",
+    "name": "Katar",
+    "country": "Katar",
+    "countryCode": "QAT",
+    "lat": 25.2695,
+    "lng": 51.2128,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: katarský rijál. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 2,6 mil. obyvatel, hlavní město Dauhá."
+      }
+    ]
+  },
+  {
+    "id": "kuvajt",
+    "type": "country",
+    "name": "Kuvajt",
+    "country": "Kuvajt",
+    "countryCode": "KWT",
+    "lat": 29.1667,
+    "lng": 47.6,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: Kuvajtský dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 4,3 mil. obyvatel, hlavní město Kuvajt."
+      }
+    ]
+  },
+  {
+    "id": "kyrgyzstan",
+    "type": "country",
+    "name": "Kyrgyzstán",
+    "country": "Kyrgyzstán",
+    "countryCode": "KGZ",
+    "lat": 41,
+    "lng": 75,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: kyrgyzština. Měna: Kyrgyzský som. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 7,3 mil. obyvatel, hlavní město Biškek."
+      }
+    ]
+  },
+  {
+    "id": "laos",
+    "type": "country",
+    "name": "Laos",
+    "country": "Laos",
+    "countryCode": "LAO",
+    "lat": 18.2,
+    "lng": 104.1,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: laoština. Měna: Laoský kip. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 6,9 mil. obyvatel, hlavní město Vientiane."
+      }
+    ]
+  },
+  {
+    "id": "libanon",
+    "type": "country",
+    "name": "Libanon",
+    "country": "Libanon",
+    "countryCode": "LBN",
+    "lat": 33.8333,
+    "lng": 35.7667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: libanonská libra. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 5,3 mil. obyvatel, hlavní město Bejrút."
+      }
+    ]
+  },
+  {
+    "id": "malajsie",
+    "type": "country",
+    "name": "Malajsie",
+    "country": "Malajsie",
+    "countryCode": "MYS",
+    "lat": 3.7805,
+    "lng": 102.3144,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: malajština. Měna: malajsijský ringgit. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 34,2 mil. obyvatel, hlavní město Kuala Lumpur."
+      }
+    ]
+  },
+  {
+    "id": "maledivy",
+    "type": "country",
+    "name": "Maledivy",
+    "country": "Maledivy",
+    "countryCode": "MDV",
+    "lat": 4.18,
+    "lng": 73.51,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: Divehi. Měna: Maledivská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 436 tis. obyvatel, hlavní město Male."
+      }
+    ]
+  },
+  {
+    "id": "mongolsko",
+    "type": "country",
+    "name": "Mongolsko",
+    "country": "Mongolsko",
+    "countryCode": "MNG",
+    "lat": 46,
+    "lng": 105,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: mongolština. Měna: Tugrik. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 3,4 mil. obyvatel, hlavní město Ulánbátar."
+      }
+    ]
+  },
+  {
+    "id": "myanmar",
+    "type": "country",
+    "name": "Myanmar",
+    "country": "Myanmar",
+    "countryCode": "MMR",
+    "lat": 22,
+    "lng": 96,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: barmština. Měna: Myanmarský kyat. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 53,4 mil. obyvatel, hlavní město Neipyijto."
+      }
+    ]
+  },
+  {
+    "id": "nepal",
+    "type": "country",
+    "name": "Nepál",
+    "country": "Nepál",
+    "countryCode": "NPL",
+    "lat": 28,
+    "lng": 84,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: nepálština. Měna: Nepálská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 29,2 mil. obyvatel, hlavní město Káthmándú."
+      }
+    ]
+  },
+  {
+    "id": "oman",
+    "type": "country",
+    "name": "Omán",
+    "country": "Omán",
+    "countryCode": "OMN",
+    "lat": 21,
+    "lng": 57,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: Ománský rial. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 5,1 mil. obyvatel, hlavní město Maskat."
+      }
+    ]
+  },
+  {
+    "id": "pakistan",
+    "type": "country",
+    "name": "Pákistán",
+    "country": "Pákistán",
+    "countryCode": "PAK",
+    "lat": 30,
+    "lng": 71,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: urdština, angličtina. Měna: Pákistánská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 255 mil. obyvatel, hlavní město Islámábád."
+      }
+    ]
+  },
+  {
+    "id": "saudska-arabie",
+    "type": "country",
+    "name": "Saúdská Arábie",
+    "country": "Saúdská Arábie",
+    "countryCode": "SAU",
+    "lat": 23.7167,
+    "lng": 44.1167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: saúdský rijál. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 33 mil. obyvatel, hlavní město Rijád."
+      }
+    ]
+  },
+  {
+    "id": "severni-korea",
+    "type": "country",
+    "name": "Severní Korea",
+    "country": "Severní Korea",
+    "countryCode": "PRK",
+    "lat": 40,
+    "lng": 127,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: korejština, Severokorejský standardní jazyk. Měna: Severokorejský won. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 26,4 mil. obyvatel, hlavní město Pchjongjang."
+      }
+    ]
+  },
+  {
+    "id": "singapur",
+    "type": "country",
+    "name": "Singapur",
+    "country": "Singapur",
+    "countryCode": "SGP",
+    "lat": 1.3,
+    "lng": 103.8,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, tamilština, malajština, standardní čínština. Měna: Singapurský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 5,9 mil. obyvatel, hlavní město Singapur."
+      }
+    ]
+  },
+  {
+    "id": "spojene-arabske-emiraty",
+    "type": "country",
+    "name": "Spojené arabské emiráty",
+    "country": "Spojené arabské emiráty",
+    "countryCode": "ARE",
+    "lat": 24.4,
+    "lng": 54.3,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: dirham Spojených arabských emirátů. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 10,1 mil. obyvatel, hlavní město Abú Zabí."
+      }
+    ]
+  },
+  {
+    "id": "sri-lanka",
+    "type": "country",
+    "name": "Srí Lanka",
+    "country": "Srí Lanka",
+    "countryCode": "LKA",
+    "lat": 7,
+    "lng": 81,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: tamilština, sinhálština. Měna: Srílanská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 22 mil. obyvatel, hlavní město Kolombo, Šrí Džajavardanapura Kotte."
+      }
+    ]
+  },
+  {
+    "id": "stat-palestina",
+    "type": "country",
+    "name": "Stát Palestina",
+    "country": "Stát Palestina",
+    "countryCode": "PSE",
+    "lat": 32,
+    "lng": 35.25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: nový izraelský šekel. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 5,4 mil. obyvatel, hlavní město Východní Jeruzalém, Rámaláh."
+      }
+    ]
+  },
+  {
+    "id": "syrie",
+    "type": "country",
+    "name": "Sýrie",
+    "country": "Sýrie",
+    "countryCode": "SYR",
+    "lat": 35.2167,
+    "lng": 38.5833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: syrská libra. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 23 mil. obyvatel, hlavní město Damašek."
+      }
+    ]
+  },
+  {
+    "id": "tadzikistan",
+    "type": "country",
+    "name": "Tádžikistán",
+    "country": "Tádžikistán",
+    "countryCode": "TJK",
+    "lat": 38.5833,
+    "lng": 71.3667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: tádžičtina. Měna: Tádžický somoni. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 9,5 mil. obyvatel, hlavní město Dušanbe."
+      }
+    ]
+  },
+  {
+    "id": "thajsko",
+    "type": "country",
+    "name": "Thajsko",
+    "country": "Thajsko",
+    "countryCode": "THA",
+    "lat": 14,
+    "lng": 101,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: thajština. Měna: Thajský baht. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 66,2 mil. obyvatel, hlavní město Bangkok."
+      }
+    ]
+  },
+  {
+    "id": "tchaj-wan",
+    "type": "country",
+    "name": "Tchaj-wan",
+    "country": "Tchaj-wan",
+    "countryCode": "TWN",
+    "lat": 24,
+    "lng": 121,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: tchajwanský znakový jazyk, Amis, tchajwanština, Rukai, Bunun, Kanakanavu, standardní tchajwanská mandarínština, Paiwan, Yami, atayalština, Saaroa, Kavalan, Tsou, seedičtina, Puyuma, Saisiyat, sakizayština, Taiwanese Hakka, Truku, Matsu dialect, Kinmen dialect, Wuqiu dialect. Měna: tchajwanský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 23,3 mil. obyvatel, hlavní město Tchaj-pej."
+      }
+    ]
+  },
+  {
+    "id": "turkmenistan",
+    "type": "country",
+    "name": "Turkmenistán",
+    "country": "Turkmenistán",
+    "countryCode": "TKM",
+    "lat": 39,
+    "lng": 60,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: turkmenština. Měna: Turkmenský manat. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 6,1 mil. obyvatel, hlavní město Ašchabad."
+      }
+    ]
+  },
+  {
+    "id": "uzbekistan",
+    "type": "country",
+    "name": "Uzbekistán",
+    "country": "Uzbekistán",
+    "countryCode": "UZB",
+    "lat": 41,
+    "lng": 66,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: uzbečtina. Měna: Uzbecký sum. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 34,9 mil. obyvatel, hlavní město Taškent."
+      }
+    ]
+  },
+  {
+    "id": "vietnam",
+    "type": "country",
+    "name": "Vietnam",
+    "country": "Vietnam",
+    "countryCode": "VNM",
+    "lat": 16,
+    "lng": 108,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: vietnamština. Měna: Vietnamský dong. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 96,2 mil. obyvatel, hlavní město Hanoj."
+      }
+    ]
+  },
+  {
+    "id": "vychodni-timor",
+    "type": "country",
+    "name": "Východní Timor",
+    "country": "Východní Timor",
+    "countryCode": "TLS",
+    "lat": -8.9667,
+    "lng": 125.75,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština, Tetum. Měna: americký dolar, Východotimorské centavové mince. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 1,4 mil. obyvatel, hlavní město Dili."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "albanie",
+    "type": "country",
+    "name": "Albánie",
+    "country": "Albánie",
+    "countryCode": "ALB",
+    "lat": 41,
+    "lng": 20,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: albánština. Měna: Albánský lek. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 2,8 mil. obyvatel, hlavní město Tirana."
+      }
+    ]
+  },
+  {
+    "id": "andorra",
+    "type": "country",
+    "name": "Andorra",
+    "country": "Andorra",
+    "countryCode": "AND",
+    "lat": 42.5425,
+    "lng": 1.6,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: katalánština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 90 tis. obyvatel, hlavní město Andorra la Vella."
+      }
+    ]
+  },
+  {
+    "id": "belgie",
+    "type": "country",
+    "name": "Belgie",
+    "country": "Belgie",
+    "countryCode": "BEL",
+    "lat": 50.6411,
+    "lng": 4.6681,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, němčina, nizozemština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 11,8 mil. obyvatel, hlavní město Brusel."
+      }
+    ]
+  },
+  {
+    "id": "belorusko",
+    "type": "country",
+    "name": "Bělorusko",
+    "country": "Bělorusko",
+    "countryCode": "BLR",
+    "lat": 53.5283,
+    "lng": 28.0467,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: ruština, běloruština. Měna: běloruský rubl. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 9,1 mil. obyvatel, hlavní město Minsk."
+      }
+    ]
+  },
+  {
+    "id": "bosna-a-hercegovina",
+    "type": "country",
+    "name": "Bosna a Hercegovina",
+    "country": "Bosna a Hercegovina",
+    "countryCode": "BIH",
+    "lat": 44,
+    "lng": 18,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: chorvatština, srbština, bosenština. Měna: Konvertibilní marka, Bosnia and Herzegovina dinar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 3,8 mil. obyvatel, hlavní město Sarajevo."
+      }
+    ]
+  },
+  {
+    "id": "bulharsko",
+    "type": "country",
+    "name": "Bulharsko",
+    "country": "Bulharsko",
+    "countryCode": "BGR",
+    "lat": 42.75,
+    "lng": 25.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: bulharština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 6,4 mil. obyvatel, hlavní město Sofie."
+      }
+    ]
+  },
+  {
+    "id": "cerna-hora",
+    "type": "country",
+    "name": "Černá Hora",
+    "country": "Černá Hora",
+    "countryCode": "MNE",
+    "lat": 42.7667,
+    "lng": 19.2167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: černohorština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 617 tis. obyvatel, hlavní město Podgorica."
+      }
+    ]
+  },
+  {
+    "id": "cesko",
+    "type": "country",
+    "name": "Česko",
+    "country": "Česko",
+    "countryCode": "CZE",
+    "lat": 50,
+    "lng": 15,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: čeština. Měna: koruna česká. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 10,9 mil. obyvatel, hlavní město Praha."
+      }
+    ]
+  },
+  {
+    "id": "estonsko",
+    "type": "country",
+    "name": "Estonsko",
+    "country": "Estonsko",
+    "countryCode": "EST",
+    "lat": 59,
+    "lng": 26,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: estonština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 1,4 mil. obyvatel, hlavní město Tallinn."
+      }
+    ]
+  },
+  {
+    "id": "finsko",
+    "type": "country",
+    "name": "Finsko",
+    "country": "Finsko",
+    "countryCode": "FIN",
+    "lat": 65,
+    "lng": 27,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: finština, švédština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 5,7 mil. obyvatel, hlavní město Helsinky."
+      }
+    ]
+  },
+  {
+    "id": "francie",
+    "type": "country",
+    "name": "Francie",
+    "country": "Francie",
+    "countryCode": "FRA",
+    "lat": 47,
+    "lng": 2,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: euro, CFP frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 68,6 mil. obyvatel, hlavní město Paříž."
+      }
+    ]
+  },
+  {
+    "id": "gruzie",
+    "type": "country",
+    "name": "Gruzie",
+    "country": "Gruzie",
+    "countryCode": "GEO",
+    "lat": 42,
+    "lng": 44,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: gruzínština. Měna: gruzínský lari. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 3,9 mil. obyvatel, hlavní město Tbilisi."
+      }
+    ]
+  },
+  {
+    "id": "chorvatsko",
+    "type": "country",
+    "name": "Chorvatsko",
+    "country": "Chorvatsko",
+    "countryCode": "HRV",
+    "lat": 45.25,
+    "lng": 15.4667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: chorvatština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 3,9 mil. obyvatel, hlavní město Záhřeb."
+      }
+    ]
+  },
+  {
+    "id": "irsko",
+    "type": "country",
+    "name": "Irsko",
+    "country": "Irsko",
+    "countryCode": "IRL",
+    "lat": 53,
+    "lng": -8,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, irština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 5,1 mil. obyvatel, hlavní město Dublin."
+      }
+    ]
+  },
+  {
+    "id": "island",
+    "type": "country",
+    "name": "Island",
+    "country": "Island",
+    "countryCode": "ISL",
+    "lat": 65,
+    "lng": -19,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: islandština. Měna: Islandská koruna. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 376 tis. obyvatel, hlavní město Reykjavík."
+      }
+    ]
+  },
+  {
+    "id": "italie",
+    "type": "country",
+    "name": "Itálie",
+    "country": "Itálie",
+    "countryCode": "ITA",
+    "lat": 42.5,
+    "lng": 12.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: italština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 58,9 mil. obyvatel, hlavní město Řím."
+      }
+    ]
+  },
+  {
+    "id": "kazachstan",
+    "type": "country",
+    "name": "Kazachstán",
+    "country": "Kazachstán",
+    "countryCode": "KAZ",
+    "lat": 48,
+    "lng": 68,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: ruština, kazaština. Měna: Tenge. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa a Asie, přibližně 20,1 mil. obyvatel, hlavní město Astana."
+      }
+    ]
+  },
+  {
+    "id": "kosovo",
+    "type": "country",
+    "name": "Kosovo",
+    "country": "Kosovo",
+    "countryCode": "XKS",
+    "lat": 42.55,
+    "lng": 20.8333,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: albánština, srbština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 1,6 mil. obyvatel, hlavní město Priština."
+      }
+    ]
+  },
+  {
+    "id": "kypr",
+    "type": "country",
+    "name": "Kypr",
+    "country": "Kypr",
+    "countryCode": "CYP",
+    "lat": 35,
+    "lng": 33,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: turečtina, novořečtina. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 1,3 mil. obyvatel, hlavní město Nikósie."
+      }
+    ]
+  },
+  {
+    "id": "lichtenstejnsko",
+    "type": "country",
+    "name": "Lichtenštejnsko",
+    "country": "Lichtenštejnsko",
+    "countryCode": "LIE",
+    "lat": 47.145,
+    "lng": 9.5539,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: němčina. Měna: švýcarský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 38 tis. obyvatel, hlavní město Vaduz."
+      }
+    ]
+  },
+  {
+    "id": "litva",
+    "type": "country",
+    "name": "Litva",
+    "country": "Litva",
+    "countryCode": "LTU",
+    "lat": 55.2,
+    "lng": 24,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: litevština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 2,9 mil. obyvatel, hlavní město Vilnius."
+      }
+    ]
+  },
+  {
+    "id": "lotyssko",
+    "type": "country",
+    "name": "Lotyšsko",
+    "country": "Lotyšsko",
+    "countryCode": "LVA",
+    "lat": 57,
+    "lng": 25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: lotyština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 1,8 mil. obyvatel, hlavní město Riga."
+      }
+    ]
+  },
+  {
+    "id": "lucembursko",
+    "type": "country",
+    "name": "Lucembursko",
+    "country": "Lucembursko",
+    "countryCode": "LUX",
+    "lat": 49.77,
+    "lng": 6.13,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, němčina, lucemburština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 691 tis. obyvatel, hlavní město Lucemburk."
+      }
+    ]
+  },
+  {
+    "id": "madarsko",
+    "type": "country",
+    "name": "Maďarsko",
+    "country": "Maďarsko",
+    "countryCode": "HUN",
+    "lat": 47,
+    "lng": 19,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: maďarština. Měna: maďarský forint. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 9,5 mil. obyvatel, hlavní město Budapešť."
+      }
+    ]
+  },
+  {
+    "id": "malta",
+    "type": "country",
+    "name": "Malta",
+    "country": "Malta",
+    "countryCode": "MLT",
+    "lat": 35.9,
+    "lng": 14.4,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, maltština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 553 tis. obyvatel, hlavní město Valletta."
+      }
+    ]
+  },
+  {
+    "id": "moldavsko",
+    "type": "country",
+    "name": "Moldavsko",
+    "country": "Moldavsko",
+    "countryCode": "MDA",
+    "lat": 47.25,
+    "lng": 28.5167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: rumunština. Měna: moldavský lei. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 2,4 mil. obyvatel, hlavní město Kišiněv."
+      }
+    ]
+  },
+  {
+    "id": "monako",
+    "type": "country",
+    "name": "Monako",
+    "country": "Monako",
+    "countryCode": "MCO",
+    "lat": 43.7311,
+    "lng": 7.42,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 39 tis. obyvatel, hlavní město Monako."
+      }
+    ]
+  },
+  {
+    "id": "nemecko",
+    "type": "country",
+    "name": "Německo",
+    "country": "Německo",
+    "countryCode": "DEU",
+    "lat": 51,
+    "lng": 10,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: němčina. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 83,5 mil. obyvatel, hlavní město Berlín."
+      }
+    ]
+  },
+  {
+    "id": "nizozemske-kralovstvi",
+    "type": "country",
+    "name": "Nizozemské království",
+    "country": "Nizozemské království",
+    "countryCode": "NLD",
+    "lat": 52.3667,
+    "lng": 4.8833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: nizozemština. Měna: euro, americký dolar, Arubský florin, Karibský gulden. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 17,1 mil. obyvatel, hlavní město Amsterdam."
+      }
+    ]
+  },
+  {
+    "id": "norsko",
+    "type": "country",
+    "name": "Norsko",
+    "country": "Norsko",
+    "countryCode": "NOR",
+    "lat": 59.9333,
+    "lng": 10.6833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: norština, nynorsk, bokmål, sámské jazyky. Měna: norská koruna. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 5,6 mil. obyvatel, hlavní město DOPLNIT."
+      }
+    ]
+  },
+  {
+    "id": "polsko",
+    "type": "country",
+    "name": "Polsko",
+    "country": "Polsko",
+    "countryCode": "POL",
+    "lat": 52,
+    "lng": 19,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: polština. Měna: zlotý. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 37,6 mil. obyvatel, hlavní město Varšava."
+      }
+    ]
+  },
+  {
+    "id": "portugalsko",
+    "type": "country",
+    "name": "Portugalsko",
+    "country": "Portugalsko",
+    "countryCode": "PRT",
+    "lat": 38.7,
+    "lng": -9.1833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 10,3 mil. obyvatel, hlavní město Lisabon."
+      }
+    ]
+  },
+  {
+    "id": "rakousko",
+    "type": "country",
+    "name": "Rakousko",
+    "country": "Rakousko",
+    "countryCode": "AUT",
+    "lat": 48,
+    "lng": 14,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: němčina, Austrian Sign Language. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 9 mil. obyvatel, hlavní město Vídeň."
+      }
+    ]
+  },
+  {
+    "id": "rumunsko",
+    "type": "country",
+    "name": "Rumunsko",
+    "country": "Rumunsko",
+    "countryCode": "ROU",
+    "lat": 46,
+    "lng": 25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: rumunština. Měna: rumunský lei. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 19,1 mil. obyvatel, hlavní město Bukurešť."
+      }
+    ]
+  },
+  {
+    "id": "rusko",
+    "type": "country",
+    "name": "Rusko",
+    "country": "Rusko",
+    "countryCode": "RUS",
+    "lat": 66.4167,
+    "lng": 94.25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: ruština. Měna: ruský rubl. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa a Asie, přibližně 146 mil. obyvatel, hlavní město Moskva."
+      }
+    ]
+  },
+  {
+    "id": "recko",
+    "type": "country",
+    "name": "Řecko",
+    "country": "Řecko",
+    "countryCode": "GRC",
+    "lat": 38.5,
+    "lng": 23,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: řečtina. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 10,6 mil. obyvatel, hlavní město Athény."
+      }
+    ]
+  },
+  {
+    "id": "san-marino",
+    "type": "country",
+    "name": "San Marino",
+    "country": "San Marino",
+    "countryCode": "SMR",
+    "lat": 43.9333,
+    "lng": 12.4667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: italština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 34 tis. obyvatel, hlavní město San Marino."
+      }
+    ]
+  },
+  {
+    "id": "severni-makedonie",
+    "type": "country",
+    "name": "Severní Makedonie",
+    "country": "Severní Makedonie",
+    "countryCode": "MKD",
+    "lat": 41.65,
+    "lng": 21.7167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: albánština, makedonština. Měna: Makedonský denár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 1,8 mil. obyvatel, hlavní město Skopje."
+      }
+    ]
+  },
+  {
+    "id": "slovensko",
+    "type": "country",
+    "name": "Slovensko",
+    "country": "Slovensko",
+    "countryCode": "SVK",
+    "lat": 48.7,
+    "lng": 19.7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: slovenština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 5,4 mil. obyvatel, hlavní město Bratislava."
+      }
+    ]
+  },
+  {
+    "id": "slovinsko",
+    "type": "country",
+    "name": "Slovinsko",
+    "country": "Slovinsko",
+    "countryCode": "SVN",
+    "lat": 46,
+    "lng": 15,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: slovinština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 2,1 mil. obyvatel, hlavní město Lublaň."
+      }
+    ]
+  },
+  {
+    "id": "spojene-kralovstvi",
+    "type": "country",
+    "name": "Spojené království",
+    "country": "Spojené království",
+    "countryCode": "GBR",
+    "lat": 54.6,
+    "lng": -2,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: libra šterlinků. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 67,3 mil. obyvatel, hlavní město Londýn."
+      }
+    ]
+  },
+  {
+    "id": "srbsko",
+    "type": "country",
+    "name": "Srbsko",
+    "country": "Srbsko",
+    "countryCode": "SRB",
+    "lat": 43.95,
+    "lng": 20.9333,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: srbština. Měna: Srbský dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 6,6 mil. obyvatel, hlavní město Bělehrad."
+      }
+    ]
+  },
+  {
+    "id": "spanelsko",
+    "type": "country",
+    "name": "Španělsko",
+    "country": "Španělsko",
+    "countryCode": "ESP",
+    "lat": 40.2,
+    "lng": -3.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 48,6 mil. obyvatel, hlavní město Madrid."
+      }
+    ]
+  },
+  {
+    "id": "svedsko",
+    "type": "country",
+    "name": "Švédsko",
+    "country": "Švédsko",
+    "countryCode": "SWE",
+    "lat": 61,
+    "lng": 15,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: švédština. Měna: švédská koruna. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 10,6 mil. obyvatel, hlavní město Stockholm."
+      }
+    ]
+  },
+  {
+    "id": "svycarsko",
+    "type": "country",
+    "name": "Švýcarsko",
+    "country": "Švýcarsko",
+    "countryCode": "CHE",
+    "lat": 46.7986,
+    "lng": 8.232,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, němčina, italština, rétorománština. Měna: švýcarský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 9,1 mil. obyvatel, hlavní město Bern."
+      }
+    ]
+  },
+  {
+    "id": "turecko",
+    "type": "country",
+    "name": "Turecko",
+    "country": "Turecko",
+    "countryCode": "TUR",
+    "lat": 39,
+    "lng": 36,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: turečtina. Měna: turecká lira. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa a Asie, přibližně 85,4 mil. obyvatel, hlavní město Ankara."
+      }
+    ]
+  },
+  {
+    "id": "ukrajina",
+    "type": "country",
+    "name": "Ukrajina",
+    "country": "Ukrajina",
+    "countryCode": "UKR",
+    "lat": 49,
+    "lng": 32,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: ukrajinština. Měna: ukrajinská hřivna. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 41,2 mil. obyvatel, hlavní město Kyjev."
+      }
+    ]
+  },
+  {
+    "id": "vatikan",
+    "type": "country",
+    "name": "Vatikán",
+    "country": "Vatikán",
+    "countryCode": "VAT",
+    "lat": 41.904,
+    "lng": 12.453,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: latina, italština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 949 obyvatel, hlavní město Vatikán."
+      }
+    ]
+  }
+]

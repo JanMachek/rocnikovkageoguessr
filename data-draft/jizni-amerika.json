@@ -1,0 +1,338 @@
+[
+  {
+    "id": "argentina",
+    "type": "country",
+    "name": "Argentina",
+    "country": "Argentina",
+    "countryCode": "ARG",
+    "lat": -34,
+    "lng": -64,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí DOPLNIT (vlevo/vpravo)."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: Argentinské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 47,3 mil. obyvatel, hlavní město Buenos Aires."
+      }
+    ]
+  },
+  {
+    "id": "bolivie",
+    "type": "country",
+    "name": "Bolívie",
+    "country": "Bolívie",
+    "countryCode": "BOL",
+    "lat": -17.0569,
+    "lng": -64.9912,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, ajmarština, kečuánština, guaranština. Měna: Bolivijský boliviano. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 12,2 mil. obyvatel, hlavní město La Paz, Sucre."
+      }
+    ]
+  },
+  {
+    "id": "brazilie",
+    "type": "country",
+    "name": "Brazílie",
+    "country": "Brazílie",
+    "countryCode": "BRA",
+    "lat": -14,
+    "lng": -53,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština. Měna: Brazilský real. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 214 mil. obyvatel, hlavní město Brasília."
+      }
+    ]
+  },
+  {
+    "id": "ekvador",
+    "type": "country",
+    "name": "Ekvádor",
+    "country": "Ekvádor",
+    "countryCode": "ECU",
+    "lat": -1,
+    "lng": -78,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, šuarština, Northern Quichua. Měna: americký dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 16,9 mil. obyvatel, hlavní město Quito."
+      }
+    ]
+  },
+  {
+    "id": "guyana",
+    "type": "country",
+    "name": "Guyana",
+    "country": "Guyana",
+    "countryCode": "GUY",
+    "lat": 5.7333,
+    "lng": -59.3167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Guyanský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 879 tis. obyvatel, hlavní město Georgetown."
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "type": "country",
+    "name": "Chile",
+    "country": "Chile",
+    "countryCode": "CHL",
+    "lat": -33,
+    "lng": -71,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: Chilské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 19,5 mil. obyvatel, hlavní město Santiago de Chile."
+      }
+    ]
+  },
+  {
+    "id": "kolumbie",
+    "type": "country",
+    "name": "Kolumbie",
+    "country": "Kolumbie",
+    "countryCode": "COL",
+    "lat": 4,
+    "lng": -73.25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: Kolumbijské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 52,3 mil. obyvatel, hlavní město Bogota."
+      }
+    ]
+  },
+  {
+    "id": "paraguay",
+    "type": "country",
+    "name": "Paraguay",
+    "country": "Paraguay",
+    "countryCode": "PRY",
+    "lat": -23.5,
+    "lng": -58,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, guaranština. Měna: paraguayský guaraní. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 6,8 mil. obyvatel, hlavní město Asunción."
+      }
+    ]
+  },
+  {
+    "id": "peru",
+    "type": "country",
+    "name": "Peru",
+    "country": "Peru",
+    "countryCode": "PER",
+    "lat": -9.4,
+    "lng": -76,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, ajmarština, kečuánština. Měna: Peruánský sol. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 34,2 mil. obyvatel, hlavní město Lima."
+      }
+    ]
+  },
+  {
+    "id": "surinam",
+    "type": "country",
+    "name": "Surinam",
+    "country": "Surinam",
+    "countryCode": "SUR",
+    "lat": 4,
+    "lng": -56,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: nizozemština. Měna: Surinamský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 563 tis. obyvatel, hlavní město Paramaribo."
+      }
+    ]
+  },
+  {
+    "id": "uruguay",
+    "type": "country",
+    "name": "Uruguay",
+    "country": "Uruguay",
+    "countryCode": "URY",
+    "lat": -33,
+    "lng": -56,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: DOPLNIT. Měna: Uruguayské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 3,4 mil. obyvatel, hlavní město Montevideo."
+      }
+    ]
+  },
+  {
+    "id": "venezuela",
+    "type": "country",
+    "name": "Venezuela",
+    "country": "Venezuela",
+    "countryCode": "VEN",
+    "lat": 8,
+    "lng": -67,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, Venezuelan Sign Language. Měna: sovereign bolivar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 31,3 mil. obyvatel, hlavní město Caracas."
+      }
+    ]
+  }
+]
