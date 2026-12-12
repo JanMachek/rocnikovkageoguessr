@@ -1,0 +1,646 @@
+[
+  {
+    "id": "antigua-a-barbuda",
+    "type": "country",
+    "name": "Antigua a Barbuda",
+    "country": "Antigua a Barbuda",
+    "countryCode": "ATG",
+    "lat": 17.1167,
+    "lng": -61.85,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, angličtina. Měna: Východokaribský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 101 tis. obyvatel, hlavní město St. John's."
+      }
+    ]
+  },
+  {
+    "id": "bahamy",
+    "type": "country",
+    "name": "Bahamy",
+    "country": "Bahamy",
+    "countryCode": "BHS",
+    "lat": 25,
+    "lng": -77.4,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Bahamský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 399 tis. obyvatel, hlavní město Nassau."
+      }
+    ]
+  },
+  {
+    "id": "barbados",
+    "type": "country",
+    "name": "Barbados",
+    "country": "Barbados",
+    "countryCode": "BRB",
+    "lat": 13.17,
+    "lng": -59.5525,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, Bajan Creole. Měna: Barbadoský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 303 tis. obyvatel, hlavní město Bridgetown."
+      }
+    ]
+  },
+  {
+    "id": "belize",
+    "type": "country",
+    "name": "Belize",
+    "country": "Belize",
+    "countryCode": "BLZ",
+    "lat": 17.0667,
+    "lng": -88.7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Belizský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 411 tis. obyvatel, hlavní město Belmopan."
+      }
+    ]
+  },
+  {
+    "id": "dominika",
+    "type": "country",
+    "name": "Dominika",
+    "country": "Dominika",
+    "countryCode": "DMA",
+    "lat": 15.4167,
+    "lng": -61.3333,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Východokaribský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 75 tis. obyvatel, hlavní město Roseau."
+      }
+    ]
+  },
+  {
+    "id": "dominikanska-republika",
+    "type": "country",
+    "name": "Dominikánská republika",
+    "country": "Dominikánská republika",
+    "countryCode": "DOM",
+    "lat": 18.8,
+    "lng": -70.2,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: dominikánské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 10,8 mil. obyvatel, hlavní město Santo Domingo."
+      }
+    ]
+  },
+  {
+    "id": "grenada",
+    "type": "country",
+    "name": "Grenada",
+    "country": "Grenada",
+    "countryCode": "GRD",
+    "lat": 12.1,
+    "lng": -61.7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, Grenadian Creole English. Měna: Východokaribský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 114 tis. obyvatel, hlavní město St. George's."
+      }
+    ]
+  },
+  {
+    "id": "guatemala",
+    "type": "country",
+    "name": "Guatemala",
+    "country": "Guatemala",
+    "countryCode": "GTM",
+    "lat": 15.5,
+    "lng": -90.25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: guatemalský quetzal. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 17,3 mil. obyvatel, hlavní město Ciudad de Guatemala."
+      }
+    ]
+  },
+  {
+    "id": "haiti",
+    "type": "country",
+    "name": "Haiti",
+    "country": "Haiti",
+    "countryCode": "HTI",
+    "lat": 19,
+    "lng": -72.8,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, haitská kreolština. Měna: Haitský gourde. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 11 mil. obyvatel, hlavní město Port-au-Prince."
+      }
+    ]
+  },
+  {
+    "id": "honduras",
+    "type": "country",
+    "name": "Honduras",
+    "country": "Honduras",
+    "countryCode": "HND",
+    "lat": 14.6333,
+    "lng": -86.8167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: Honduraská lempira. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 11 mil. obyvatel, hlavní město Tegucigalpa."
+      }
+    ]
+  },
+  {
+    "id": "jamajka",
+    "type": "country",
+    "name": "Jamajka",
+    "country": "Jamajka",
+    "countryCode": "JAM",
+    "lat": 18.18,
+    "lng": -77.4,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, Jamajský patois. Měna: Jamajský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 2,7 mil. obyvatel, hlavní město Kingston."
+      }
+    ]
+  },
+  {
+    "id": "kanada",
+    "type": "country",
+    "name": "Kanada",
+    "country": "Kanada",
+    "countryCode": "CAN",
+    "lat": 56,
+    "lng": -109,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, angličtina. Měna: Kanadský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 41,8 mil. obyvatel, hlavní město Ottawa."
+      }
+    ]
+  },
+  {
+    "id": "kostarika",
+    "type": "country",
+    "name": "Kostarika",
+    "country": "Kostarika",
+    "countryCode": "CRI",
+    "lat": 10,
+    "lng": -84,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: Kostarický colón. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 5,3 mil. obyvatel, hlavní město San José."
+      }
+    ]
+  },
+  {
+    "id": "kuba",
+    "type": "country",
+    "name": "Kuba",
+    "country": "Kuba",
+    "countryCode": "CUB",
+    "lat": 22,
+    "lng": -79.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: Kubánské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 11 mil. obyvatel, hlavní město Havana."
+      }
+    ]
+  },
+  {
+    "id": "mexiko",
+    "type": "country",
+    "name": "Mexiko",
+    "country": "Mexiko",
+    "countryCode": "MEX",
+    "lat": 23,
+    "lng": -102,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, nahuatl, Yukatéčtina. Měna: Mexické peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 132 mil. obyvatel, hlavní město Ciudad de México."
+      }
+    ]
+  },
+  {
+    "id": "nikaragua",
+    "type": "country",
+    "name": "Nikaragua",
+    "country": "Nikaragua",
+    "countryCode": "NIC",
+    "lat": 13,
+    "lng": -85,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: Nikaragujská córdoba. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 7 mil. obyvatel, hlavní město Managua."
+      }
+    ]
+  },
+  {
+    "id": "panama",
+    "type": "country",
+    "name": "Panama",
+    "country": "Panama",
+    "countryCode": "PAN",
+    "lat": 8.6167,
+    "lng": -80.3667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: americký dolar, Panamská balboa. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 4,6 mil. obyvatel, hlavní město Panamá."
+      }
+    ]
+  },
+  {
+    "id": "salvador",
+    "type": "country",
+    "name": "Salvador",
+    "country": "Salvador",
+    "countryCode": "SLV",
+    "lat": 13.6689,
+    "lng": -88.8661,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: americký dolar, Bitcoin. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 6 mil. obyvatel, hlavní město San Salvador."
+      }
+    ]
+  },
+  {
+    "id": "spojene-staty-americke",
+    "type": "country",
+    "name": "Spojené státy americké",
+    "country": "Spojené státy americké",
+    "countryCode": "USA",
+    "lat": 39.8282,
+    "lng": -98.5795,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, karolínština, čamorština, havajština, samojština. Měna: americký dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 340 mil. obyvatel, hlavní město Washington, D.C.."
+      }
+    ]
+  },
+  {
+    "id": "svata-lucie",
+    "type": "country",
+    "name": "Svatá Lucie",
+    "country": "Svatá Lucie",
+    "countryCode": "LCA",
+    "lat": 13.8833,
+    "lng": -60.9667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Východokaribský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 168 tis. obyvatel, hlavní město Castries."
+      }
+    ]
+  },
+  {
+    "id": "svaty-krystof-a-nevis",
+    "type": "country",
+    "name": "Svatý Kryštof a Nevis",
+    "country": "Svatý Kryštof a Nevis",
+    "countryCode": "KNA",
+    "lat": 17.2717,
+    "lng": -62.6667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Východokaribský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 47 tis. obyvatel, hlavní město Basseterre."
+      }
+    ]
+  },
+  {
+    "id": "svaty-vincenc-a-grenadiny",
+    "type": "country",
+    "name": "Svatý Vincenc a Grenadiny",
+    "country": "Svatý Vincenc a Grenadiny",
+    "countryCode": "VCT",
+    "lat": 13.25,
+    "lng": -61.2,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Východokaribský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 101 tis. obyvatel, hlavní město Kingstown."
+      }
+    ]
+  },
+  {
+    "id": "trinidad-a-tobago",
+    "type": "country",
+    "name": "Trinidad a Tobago",
+    "country": "Trinidad a Tobago",
+    "countryCode": "TTO",
+    "lat": 10.6667,
+    "lng": -61.5167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Dolar Trinidadu a Tobaga. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 1,4 mil. obyvatel, hlavní město Port of Spain."
+      }
+    ]
+  }
+]

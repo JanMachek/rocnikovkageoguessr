@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "alzirsko",
+    "type": "country",
+    "name": "Alžírsko",
+    "country": "Alžírsko",
+    "countryCode": "DZA",
+    "lat": 28,
+    "lng": 1,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština, Standard Algerian Berber. Měna: Alžírský dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 45,6 mil. obyvatel, hlavní město Alžír."
+      }
+    ]
+  },
+  {
+    "id": "angola",
+    "type": "country",
+    "name": "Angola",
+    "country": "Angola",
+    "countryCode": "AGO",
+    "lat": -12.35,
+    "lng": 17.35,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština. Měna: angolská kwanza. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 36,7 mil. obyvatel, hlavní město Luanda."
+      }
+    ]
+  },
+  {
+    "id": "benin",
+    "type": "country",
+    "name": "Benin",
+    "country": "Benin",
+    "countryCode": "BEN",
+    "lat": 8.8333,
+    "lng": 2.1833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 14,1 mil. obyvatel, hlavní město Porto Novo."
+      }
+    ]
+  },
+  {
+    "id": "botswana",
+    "type": "country",
+    "name": "Botswana",
+    "country": "Botswana",
+    "countryCode": "BWA",
+    "lat": -22.2,
+    "lng": 23.7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: botswanská pula. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 2,5 mil. obyvatel, hlavní město Gaborone."
+      }
+    ]
+  },
+  {
+    "id": "burkina-faso",
+    "type": "country",
+    "name": "Burkina Faso",
+    "country": "Burkina Faso",
+    "countryCode": "BFA",
+    "lat": 12.2667,
+    "lng": -2.0667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: djula, Bissa, Mossijština. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 23 mil. obyvatel, hlavní město Ouagadougou."
+      }
+    ]
+  },
+  {
+    "id": "burundi",
+    "type": "country",
+    "name": "Burundi",
+    "country": "Burundi",
+    "countryCode": "BDI",
+    "lat": -3.6667,
+    "lng": 29.8167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, angličtina, kirundi. Měna: Burundský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 13,7 mil. obyvatel, hlavní město Gitega."
+      }
+    ]
+  },
+  {
+    "id": "cad",
+    "type": "country",
+    "name": "Čad",
+    "country": "Čad",
+    "countryCode": "TCD",
+    "lat": 15.4667,
+    "lng": 19.4,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, arabština. Měna: Středoafrický frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 19,3 mil. obyvatel, hlavní město N'Djamena."
+      }
+    ]
+  },
+  {
+    "id": "dzibutsko",
+    "type": "country",
+    "name": "Džibutsko",
+    "country": "Džibutsko",
+    "countryCode": "DJI",
+    "lat": 11.8,
+    "lng": 42.4333,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, arabština. Měna: Džibutský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 1 mil. obyvatel, hlavní město Džibuti."
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "type": "country",
+    "name": "Egypt",
+    "country": "Egypt",
+    "countryCode": "EGY",
+    "lat": 27,
+    "lng": 29,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: egyptská libra. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 115 mil. obyvatel, hlavní město Káhira."
+      }
+    ]
+  },
+  {
+    "id": "eritrea",
+    "type": "country",
+    "name": "Eritrea",
+    "country": "Eritrea",
+    "countryCode": "ERI",
+    "lat": 15.4833,
+    "lng": 38.25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, arabština, tigrajština. Měna: Eritrejská nakfa. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 3,5 mil. obyvatel, hlavní město Asmara."
+      }
+    ]
+  },
+  {
+    "id": "etiopie",
+    "type": "country",
+    "name": "Etiopie",
+    "country": "Etiopie",
+    "countryCode": "ETH",
+    "lat": 9,
+    "lng": 40,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: amharština. Měna: Etiopský birr. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 129 mil. obyvatel, hlavní město Addis Abeba."
+      }
+    ]
+  },
+  {
+    "id": "gabon",
+    "type": "country",
+    "name": "Gabon",
+    "country": "Gabon",
+    "countryCode": "GAB",
+    "lat": -0.6833,
+    "lng": 11.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: Středoafrický frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 2,3 mil. obyvatel, hlavní město Libreville."
+      }
+    ]
+  },
+  {
+    "id": "gambie",
+    "type": "country",
+    "name": "Gambie",
+    "country": "Gambie",
+    "countryCode": "GMB",
+    "lat": 13.5,
+    "lng": -15.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Gambijský dalasi. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 2,6 mil. obyvatel, hlavní město Banjul."
+      }
+    ]
+  },
+  {
+    "id": "ghana",
+    "type": "country",
+    "name": "Ghana",
+    "country": "Ghana",
+    "countryCode": "GHA",
+    "lat": 7.9465,
+    "lng": -1.0232,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Ghanský cedi. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 32,8 mil. obyvatel, hlavní město Akkra."
+      }
+    ]
+  },
+  {
+    "id": "guinea",
+    "type": "country",
+    "name": "Guinea",
+    "country": "Guinea",
+    "countryCode": "GIN",
+    "lat": 10,
+    "lng": -11,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, languages of Guinea. Měna: Guinejský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 17,5 mil. obyvatel, hlavní město Konakry."
+      }
+    ]
+  },
+  {
+    "id": "guinea-bissau",
+    "type": "country",
+    "name": "Guinea-Bissau",
+    "country": "Guinea-Bissau",
+    "countryCode": "GNB",
+    "lat": 12,
+    "lng": -15,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 1,9 mil. obyvatel, hlavní město Bissau."
+      }
+    ]
+  },
+  {
+    "id": "jihoafricka-republika",
+    "type": "country",
+    "name": "Jihoafrická republika",
+    "country": "Jihoafrická republika",
+    "countryCode": "ZAF",
+    "lat": -29,
+    "lng": 24,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, zuluština, xhoština, afrikánština, Luvendština, severní sotho, svazijština, Setswana, Tsonga, sotština, Jižní ndebelština, South African Sign Language. Měna: jihoafrický rand. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 62 mil. obyvatel, hlavní město Pretorie, Kapské Město, Bloemfontein."
+      }
+    ]
+  },
+  {
+    "id": "jizni-sudan",
+    "type": "country",
+    "name": "Jižní Súdán",
+    "country": "Jižní Súdán",
+    "countryCode": "SSD",
+    "lat": 7,
+    "lng": 30,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: jihosúdánská libra. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 12,6 mil. obyvatel, hlavní město Džuba."
+      }
+    ]
+  },
+  {
+    "id": "kamerun",
+    "type": "country",
+    "name": "Kamerun",
+    "country": "Kamerun",
+    "countryCode": "CMR",
+    "lat": 5.1333,
+    "lng": 12.65,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, angličtina. Měna: Středoafrický frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 28,4 mil. obyvatel, hlavní město Yaoundé."
+      }
+    ]
+  },
+  {
+    "id": "kapverdy",
+    "type": "country",
+    "name": "Kapverdy",
+    "country": "Kapverdy",
+    "countryCode": "CPV",
+    "lat": 15.3,
+    "lng": -23.7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština, Kapverdská kreolština. Měna: Kapverdské escudo. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 556 tis. obyvatel, hlavní město Praia."
+      }
+    ]
+  },
+  {
+    "id": "kena",
+    "type": "country",
+    "name": "Keňa",
+    "country": "Keňa",
+    "countryCode": "KEN",
+    "lat": 0.1,
+    "lng": 38,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, svahilština. Měna: keňský šilink. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 47,6 mil. obyvatel, hlavní město Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "komory",
+    "type": "country",
+    "name": "Komory",
+    "country": "Komory",
+    "countryCode": "COM",
+    "lat": -12.3,
+    "lng": 43.7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, arabština, Komorština. Měna: Komorský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 900 tis. obyvatel, hlavní město Moroni."
+      }
+    ]
+  },
+  {
+    "id": "konzska-demokraticka-republika",
+    "type": "country",
+    "name": "Konžská demokratická republika",
+    "country": "Konžská demokratická republika",
+    "countryCode": "COD",
+    "lat": -2.88,
+    "lng": 23.6561,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: Konžský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 106 mil. obyvatel, hlavní město Kinshasa."
+      }
+    ]
+  },
+  {
+    "id": "konzska-republika",
+    "type": "country",
+    "name": "Konžská republika",
+    "country": "Konžská republika",
+    "countryCode": "COG",
+    "lat": -0.75,
+    "lng": 15.3833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: Středoafrický frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 6,3 mil. obyvatel, hlavní město Brazzaville."
+      }
+    ]
+  },
+  {
+    "id": "lesotho",
+    "type": "country",
+    "name": "Lesotho",
+    "country": "Lesotho",
+    "countryCode": "LSO",
+    "lat": -29.55,
+    "lng": 28.25,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, sotština. Měna: jihoafrický rand, Lesothský loti. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 2,2 mil. obyvatel, hlavní město Maseru."
+      }
+    ]
+  },
+  {
+    "id": "liberie",
+    "type": "country",
+    "name": "Libérie",
+    "country": "Libérie",
+    "countryCode": "LBR",
+    "lat": 6.5333,
+    "lng": -9.75,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: liberijský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 5,2 mil. obyvatel, hlavní město Monrovia."
+      }
+    ]
+  },
+  {
+    "id": "libye",
+    "type": "country",
+    "name": "Libye",
+    "country": "Libye",
+    "countryCode": "LBY",
+    "lat": 27,
+    "lng": 17,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: Libyjský dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 7,1 mil. obyvatel, hlavní město Tripolis."
+      }
+    ]
+  },
+  {
+    "id": "madagaskar",
+    "type": "country",
+    "name": "Madagaskar",
+    "country": "Madagaskar",
+    "countryCode": "MDG",
+    "lat": -20,
+    "lng": 47,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, malgaština. Měna: Malgašský ariary. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 32 mil. obyvatel, hlavní město Antananarivo."
+      }
+    ]
+  },
+  {
+    "id": "malawi",
+    "type": "country",
+    "name": "Malawi",
+    "country": "Malawi",
+    "countryCode": "MWI",
+    "lat": -13,
+    "lng": 34,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, čičevština, Tumbukština. Měna: malawiská kwacha. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 17,6 mil. obyvatel, hlavní město Lilongwe."
+      }
+    ]
+  },
+  {
+    "id": "mali",
+    "type": "country",
+    "name": "Mali",
+    "country": "Mali",
+    "countryCode": "MLI",
+    "lat": 17,
+    "lng": -4,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: bambarština, fulbština, Senufo, Bozo, Maninka, Minyanka, Soninke, Kassonke, Hassaniya Arabic, songhajské jazyky, dogonské jazyky, Tamasheq, Bobo. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 22,4 mil. obyvatel, hlavní město Bamako."
+      }
+    ]
+  },
+  {
+    "id": "maroko",
+    "type": "country",
+    "name": "Maroko",
+    "country": "Maroko",
+    "countryCode": "MAR",
+    "lat": 32,
+    "lng": -6,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština, Standard Moroccan Tamazight. Měna: marocký dirham. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 38,3 mil. obyvatel, hlavní město Rabat."
+      }
+    ]
+  },
+  {
+    "id": "mauricius",
+    "type": "country",
+    "name": "Mauricius",
+    "country": "Mauricius",
+    "countryCode": "MUS",
+    "lat": -20.2,
+    "lng": 57.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, angličtina. Měna: Mauricijská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 1,3 mil. obyvatel, hlavní město Port Louis."
+      }
+    ]
+  },
+  {
+    "id": "mauritanie",
+    "type": "country",
+    "name": "Mauritánie",
+    "country": "Mauritánie",
+    "countryCode": "MRT",
+    "lat": 21,
+    "lng": -11,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, arabština. Měna: Mauritánská ukíjá. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 4,9 mil. obyvatel, hlavní město Nuakšott."
+      }
+    ]
+  },
+  {
+    "id": "mosambik",
+    "type": "country",
+    "name": "Mosambik",
+    "country": "Mosambik",
+    "countryCode": "MOZ",
+    "lat": -19,
+    "lng": 35,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština. Měna: mosambický metical. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 29,7 mil. obyvatel, hlavní město Maputo."
+      }
+    ]
+  },
+  {
+    "id": "namibie",
+    "type": "country",
+    "name": "Namibie",
+    "country": "Namibie",
+    "countryCode": "NAM",
+    "lat": -23,
+    "lng": 17,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: jihoafrický rand, Namibijský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 2,5 mil. obyvatel, hlavní město Windhoek."
+      }
+    ]
+  },
+  {
+    "id": "niger",
+    "type": "country",
+    "name": "Niger",
+    "country": "Niger",
+    "countryCode": "NER",
+    "lat": 17,
+    "lng": 10,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: hauština. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 21,5 mil. obyvatel, hlavní město Niamey."
+      }
+    ]
+  },
+  {
+    "id": "nigerie",
+    "type": "country",
+    "name": "Nigérie",
+    "country": "Nigérie",
+    "countryCode": "NGA",
+    "lat": 9,
+    "lng": 8,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: nigerijská naira. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 211 mil. obyvatel, hlavní město Abuja."
+      }
+    ]
+  },
+  {
+    "id": "pobrezi-slonoviny",
+    "type": "country",
+    "name": "Pobřeží slonoviny",
+    "country": "Pobřeží slonoviny",
+    "countryCode": "CIV",
+    "lat": 8,
+    "lng": -6,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 31,2 mil. obyvatel, hlavní město Yamoussoukro."
+      }
+    ]
+  },
+  {
+    "id": "rovnikova-guinea",
+    "type": "country",
+    "name": "Rovníková Guinea",
+    "country": "Rovníková Guinea",
+    "countryCode": "GNQ",
+    "lat": 1.5,
+    "lng": 10,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, španělština, portugalština. Měna: Středoafrický frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 1,8 mil. obyvatel, hlavní město Ciudad de la Paz."
+      }
+    ]
+  },
+  {
+    "id": "rwanda",
+    "type": "country",
+    "name": "Rwanda",
+    "country": "Rwanda",
+    "countryCode": "RWA",
+    "lat": -2,
+    "lng": 30,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, angličtina, svahilština, rwandština. Měna: Rwandský frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 14,6 mil. obyvatel, hlavní město Kigali."
+      }
+    ]
+  },
+  {
+    "id": "senegal",
+    "type": "country",
+    "name": "Senegal",
+    "country": "Senegal",
+    "countryCode": "SEN",
+    "lat": 14.3667,
+    "lng": -14.2833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, wolofština, Balanta, Badyara. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 18,1 mil. obyvatel, hlavní město Dakar."
+      }
+    ]
+  },
+  {
+    "id": "seychely",
+    "type": "country",
+    "name": "Seychely",
+    "country": "Seychely",
+    "countryCode": "SYC",
+    "lat": -7.1,
+    "lng": 52.7667,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, angličtina, Seychelská kreolština. Měna: Seychelská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 120 tis. obyvatel, hlavní město Victoria."
+      }
+    ]
+  },
+  {
+    "id": "sierra-leone",
+    "type": "country",
+    "name": "Sierra Leone",
+    "country": "Sierra Leone",
+    "countryCode": "SLE",
+    "lat": 8.5,
+    "lng": -12.1,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, Krio. Měna: sierraleonský leone. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 7,6 mil. obyvatel, hlavní město Freetown."
+      }
+    ]
+  },
+  {
+    "id": "somalsko",
+    "type": "country",
+    "name": "Somálsko",
+    "country": "Somálsko",
+    "countryCode": "SOM",
+    "lat": 6,
+    "lng": 47,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: somálština, arabština. Měna: Somálský šilink. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 18,1 mil. obyvatel, hlavní město Mogadišo."
+      }
+    ]
+  },
+  {
+    "id": "stredoafricka-republika",
+    "type": "country",
+    "name": "Středoafrická republika",
+    "country": "Středoafrická republika",
+    "countryCode": "CAF",
+    "lat": 6.7,
+    "lng": 20.9,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, sanžština. Měna: Středoafrický frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 5,2 mil. obyvatel, hlavní město Bangui."
+      }
+    ]
+  },
+  {
+    "id": "sudan",
+    "type": "country",
+    "name": "Súdán",
+    "country": "Súdán",
+    "countryCode": "SDN",
+    "lat": 15,
+    "lng": 32,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, arabština. Měna: súdánská libra. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 48,9 mil. obyvatel, hlavní město Chartúm."
+      }
+    ]
+  },
+  {
+    "id": "svaty-tomas-a-princuv-ostrov",
+    "type": "country",
+    "name": "Svatý Tomáš a Princův ostrov",
+    "country": "Svatý Tomáš a Princův ostrov",
+    "countryCode": "STP",
+    "lat": 0.3167,
+    "lng": 6.6,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: portugalština. Měna: Svatotomášská dobra. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 204 tis. obyvatel, hlavní město São Tomé."
+      }
+    ]
+  },
+  {
+    "id": "svazijsko",
+    "type": "country",
+    "name": "Svazijsko",
+    "country": "Svazijsko",
+    "countryCode": "SWZ",
+    "lat": -26.4833,
+    "lng": 31.4333,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, svazijština. Měna: svazijský lilangeni. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 1,2 mil. obyvatel, hlavní město Mbabane, Lobamba."
+      }
+    ]
+  },
+  {
+    "id": "tanzanie",
+    "type": "country",
+    "name": "Tanzanie",
+    "country": "Tanzanie",
+    "countryCode": "TZA",
+    "lat": -6.3069,
+    "lng": 34.8539,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, svahilština. Měna: Tanzanský šilink. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 61,7 mil. obyvatel, hlavní město Dodoma."
+      }
+    ]
+  },
+  {
+    "id": "togo",
+    "type": "country",
+    "name": "Togo",
+    "country": "Togo",
+    "countryCode": "TGO",
+    "lat": 8.25,
+    "lng": 1.1833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: západoafrický CFA frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 12,4 mil. obyvatel, hlavní město Lomé."
+      }
+    ]
+  },
+  {
+    "id": "tunisko",
+    "type": "country",
+    "name": "Tunisko",
+    "country": "Tunisko",
+    "countryCode": "TUN",
+    "lat": 34,
+    "lng": 10,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: tuniský dinár. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 37,1 mil. obyvatel, hlavní město Tunis."
+      }
+    ]
+  },
+  {
+    "id": "uganda",
+    "type": "country",
+    "name": "Uganda",
+    "country": "Uganda",
+    "countryCode": "UGA",
+    "lat": 1.28,
+    "lng": 32.39,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, svahilština. Měna: Ugandský šilink. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 47,1 mil. obyvatel, hlavní město Kampala."
+      }
+    ]
+  },
+  {
+    "id": "zambie",
+    "type": "country",
+    "name": "Zambie",
+    "country": "Zambie",
+    "countryCode": "ZMB",
+    "lat": -14,
+    "lng": 28,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Zambijská kwacha. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 19,6 mil. obyvatel, hlavní město Lusaka."
+      }
+    ]
+  },
+  {
+    "id": "zimbabwe",
+    "type": "country",
+    "name": "Zimbabwe",
+    "country": "Zimbabwe",
+    "countryCode": "ZWE",
+    "lat": -19,
+    "lng": 30,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, xhoština, Ndau, Luvendština, čičevština, kojsanské jazyky, Kalanga, šonština, tongština, Setswana, Tsonga, sotština, Northern Ndebele, Nambya, Zimbabwe Sign Language, Barwe. Měna: euro, americký dolar, japonský jen, libra šterlinků, čínský jüan, indická rupie, jihoafrický rand, zimbabwský dolar, australský dolar, zimbabwský zlatý. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 15,2 mil. obyvatel, hlavní město Harare."
+      }
+    ]
+  }
+]
