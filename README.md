@@ -17,6 +17,7 @@ Kolo trvá 90 sekund. Na začátku hráč vidí první indicii a každých 15 se
 - MapLibre GL: interaktivní mapa.
 - SQLite + Drizzle ORM: databáze míst, indicií a kol
 - ESLint
+- Node24 LTS
 
 
 autoři: Jan Machek, Antonín Kořen, Václav Císař - 3.F
