@@ -1,0 +1,394 @@
+[
+  {
+    "id": "australie",
+    "type": "country",
+    "name": "Austrálie",
+    "country": "Austrálie",
+    "countryCode": "AUS",
+    "lat": -25,
+    "lng": 133,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: australský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 27,6 mil. obyvatel, hlavní město Canberra."
+      }
+    ]
+  },
+  {
+    "id": "fidzi",
+    "type": "country",
+    "name": "Fidži",
+    "country": "Fidži",
+    "countryCode": "FJI",
+    "lat": -18,
+    "lng": 178,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, fidžijština, fidžijská hindština. Měna: Fidžijský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Ostrovní Oceánie, přibližně 926 tis. obyvatel, hlavní město Suva."
+      }
+    ]
+  },
+  {
+    "id": "kiribati",
+    "type": "country",
+    "name": "Kiribati",
+    "country": "Kiribati",
+    "countryCode": "KIR",
+    "lat": 1.4667,
+    "lng": 173.0333,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, kiribatština. Měna: australský dolar, Kiribatský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Ostrovní Oceánie a Oceánie, přibližně 135 tis. obyvatel, hlavní město Jižní Tarawa."
+      }
+    ]
+  },
+  {
+    "id": "marshallovy-ostrovy",
+    "type": "country",
+    "name": "Marshallovy ostrovy",
+    "country": "Marshallovy ostrovy",
+    "countryCode": "MHL",
+    "lat": 9.82,
+    "lng": 169.29,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, maršálština. Měna: americký dolar, SOV. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 54 tis. obyvatel, hlavní město Majuro."
+      }
+    ]
+  },
+  {
+    "id": "mikronesie",
+    "type": "country",
+    "name": "Mikronésie",
+    "country": "Mikronésie",
+    "countryCode": "FSM",
+    "lat": 6.9167,
+    "lng": 158.1833,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: americký dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 76 tis. obyvatel, hlavní město Palikir."
+      }
+    ]
+  },
+  {
+    "id": "nauru",
+    "type": "country",
+    "name": "Nauru",
+    "country": "Nauru",
+    "countryCode": "NRU",
+    "lat": -0.5275,
+    "lng": 166.935,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, nauruština. Měna: australský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 14 tis. obyvatel, hlavní město Yaren."
+      }
+    ]
+  },
+  {
+    "id": "novy-zeland",
+    "type": "country",
+    "name": "Nový Zéland",
+    "country": "Nový Zéland",
+    "countryCode": "NZL",
+    "lat": -41.2,
+    "lng": 174,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, New Zealand Sign Language, maorština. Měna: Novozélandský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 5,3 mil. obyvatel, hlavní město Wellington."
+      }
+    ]
+  },
+  {
+    "id": "palau",
+    "type": "country",
+    "name": "Palau",
+    "country": "Palau",
+    "countryCode": "PLW",
+    "lat": 7.4667,
+    "lng": 134.55,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, japonština, palauština. Měna: americký dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Ostrovní Oceánie a Oceánie, přibližně 22 tis. obyvatel, hlavní město Ngerulmud."
+      }
+    ]
+  },
+  {
+    "id": "papua-nova-guinea",
+    "type": "country",
+    "name": "Papua Nová Guinea",
+    "country": "Papua Nová Guinea",
+    "countryCode": "PNG",
+    "lat": -6.3,
+    "lng": 147,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, Hiri motu, tok pisin, Papua New Guinean Sign Language. Měna: Papuánská kina. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 8,9 mil. obyvatel, hlavní město Port Moresby."
+      }
+    ]
+  },
+  {
+    "id": "samoa",
+    "type": "country",
+    "name": "Samoa",
+    "country": "Samoa",
+    "countryCode": "WSM",
+    "lat": -13.745,
+    "lng": -172.2175,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, samojština. Měna: Samojská tala. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 200 tis. obyvatel, hlavní město Apia."
+      }
+    ]
+  },
+  {
+    "id": "salomounovy-ostrovy",
+    "type": "country",
+    "name": "Šalomounovy ostrovy",
+    "country": "Šalomounovy ostrovy",
+    "countryCode": "SLB",
+    "lat": -9.4667,
+    "lng": 159.8167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: Dolar Šalomounových ostrovů. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Ostrovní Oceánie a Oceánie, přibližně 611 tis. obyvatel, hlavní město Honiara."
+      }
+    ]
+  },
+  {
+    "id": "tonga",
+    "type": "country",
+    "name": "Tonga",
+    "country": "Tonga",
+    "countryCode": "TON",
+    "lat": -20.5878,
+    "lng": -174.8103,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, tongánština. Měna: Tonžská paʻanga. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 106 tis. obyvatel, hlavní město Nuku'alofa."
+      }
+    ]
+  },
+  {
+    "id": "tuvalu",
+    "type": "country",
+    "name": "Tuvalu",
+    "country": "Tuvalu",
+    "countryCode": "TUV",
+    "lat": -7.475,
+    "lng": 178.0056,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, tuvalština. Měna: Tuvalský dolar, australský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Ostrovní Oceánie a Oceánie, přibližně 11 tis. obyvatel, hlavní město Funafuti."
+      }
+    ]
+  },
+  {
+    "id": "vanuatu",
+    "type": "country",
+    "name": "Vanuatu",
+    "country": "Vanuatu",
+    "countryCode": "VUT",
+    "lat": -16.6333,
+    "lng": 168.0167,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština, angličtina, bislamština. Měna: Vanuatský vatu. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Ostrovní Oceánie, přibližně 300 tis. obyvatel, hlavní město Port Vila."
+      }
+    ]
+  }
+]

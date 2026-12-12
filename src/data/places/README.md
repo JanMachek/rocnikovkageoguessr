@@ -44,6 +44,18 @@ Před commitem vždy spusť `npm run data:check`. Zkontroluje formát, duplicity
 | `difficulty` | `easy`, `medium` nebo `hard`. |
 | `clues` | Přesně 4 indicie s `level` 1 až 4. |
 
+## Koncepty států z Wikidat
+
+Příkaz `npm run data:import` stáhne z Wikidat všechny současné státy a vytvoří koncepty v **`data-draft/`**, jeden soubor na kontinent (`evropa.json`, `asie.json`, ...). Tyhle koncepty se do databáze **nenahrávají**.
+
+1. Spusť `npm run data:import`. Chceš-li jen vybrané státy: `npm run data:import -- --only CZE,JPN,BRA` (kódy ADM0_A3).
+2. Otevři soubor svého kontinentu v `data-draft/` a vyber státy, které chceš ve hře.
+3. Hotové státy zkopíruj do vlastního souboru v této složce (`src/data/places/`).
+4. Dopiš všechno, co je označené `DOPLNIT`: popis krajiny a fotku nebo zvuk v indicii 1, klima v indicii 2 a popis vlajky v indicii 3. Zkontroluj také `difficulty` (výchozí je `medium`) a strany jízdy.
+5. Spusť `npm run data:check`. Dokud někde zůstane `DOPLNIT`, kontrola skončí chybou a seed se nespustí.
+
+Počet obyvatel je z Wikidat a jen přibližný. Jazyky a měny zkontroluj a případně zkrať na ty hlavní.
+
 ## Fotky a zvuky (indicie 1)
 
 - `mediaType` je `image` nebo `audio`, `mediaUrl` je cesta v `public/` (soubor `public/media/praha.jpg` má `mediaUrl` `/media/praha.jpg`). Vyplň obě pole, nebo žádné.
