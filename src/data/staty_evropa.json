@@ -1,0 +1,57 @@
+ {
+    "id": "francie",
+    "type": "country",
+    "name": "Francie",
+    "country": "Francie",
+    "countryCode": "FRA",
+    "lat": 47,
+    "lng": 2,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: francouzština. Měna: euro, CFP frank. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 68,6 mil. obyvatel, hlavní město Paříž."
+      }
+    ]
+  },
+{
+    "id": "spanelsko",
+    "type": "country",
+    "name": "Španělsko",
+    "country": "Španělsko",
+    "countryCode": "ESP",
+    "lat": 40.2,
+    "lng": -3.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 48,6 mil. obyvatel, hlavní město Madrid."
+      }
+    ]
+  },
+
