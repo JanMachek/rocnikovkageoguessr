@@ -1,4 +1,5 @@
- {
+ [
+  {
     "id": "francie",
     "type": "country",
     "name": "Francie",
@@ -26,7 +27,7 @@
       }
     ]
   },
-{
+  {
     "id": "spanelsko",
     "type": "country",
     "name": "Španělsko",
@@ -54,4 +55,116 @@
       }
     ]
   },
-
+  {
+    "id": "island",
+    "type": "country",
+    "name": "Island",
+    "country": "Island",
+    "countryCode": "ISL",
+    "lat": 64.9,
+    "lng": -18.6,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: islandština. Měna: islandská koruna. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 0,4 mil. obyvatel, hlavní město Reykjavík."
+      }
+    ]
+  },
+  {
+    "id": "recko",
+    "type": "country",
+    "name": "Řecko",
+    "country": "Řecko",
+    "countryCode": "GRC",
+    "lat": 39,
+    "lng": 22,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: řečtina. Měna: euro. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 10,4 mil. obyvatel, hlavní město Atény."
+      }
+    ]
+  },
+  {
+    "id": "polsko",
+    "type": "country",
+    "name": "Polsko",
+    "country": "Polsko",
+    "countryCode": "POL",
+    "lat": 52,
+    "lng": 19,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: polština. Měna: polský zlotý. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa, přibližně 36,6 mil. obyvatel, hlavní město Varšava."
+      }
+    ]
+  },
+  {
+    "id": "rusko",
+    "type": "country",
+    "name": "Rusko",
+    "country": "Rusko",
+    "countryCode": "RUS",
+    "lat": 61,
+    "lng": 90,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: ruština. Měna: ruský rubl. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Evropa a Asie, přibližně 144 mil. obyvatel, hlavní město Moskva."
+      }
+    ]
+  }
+]
