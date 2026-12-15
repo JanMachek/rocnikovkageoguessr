@@ -1,0 +1,170 @@
+[
+  {
+    "id": "indie",
+    "type": "country",
+    "name": "Indie",
+    "country": "Indie",
+    "countryCode": "IND",
+    "lat": 21,
+    "lng": 78,
+    "difficulty": "easy",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: hindština, angličtina a mnoho dalších. Měna: indická rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 1 430 mil. obyvatel, hlavní město Nové Dillí."
+      }
+    ]
+  },
+  {
+    "id": "cina",
+    "type": "country",
+    "name": "Čína",
+    "country": "Čína",
+    "countryCode": "CHN",
+    "lat": 35,
+    "lng": 103,
+    "difficulty": "easy",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: čínština (mandarínština). Měna: renminbi (jüan). Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 1 410 mil. obyvatel, hlavní město Peking."
+      }
+    ]
+  },
+  {
+    "id": "thajsko",
+    "type": "country",
+    "name": "Thajsko",
+    "country": "Thajsko",
+    "countryCode": "THA",
+    "lat": 15,
+    "lng": 101,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: thajština. Měna: thajský baht. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 71 mil. obyvatel, hlavní město Bangkok."
+      }
+    ]
+  },
+  {
+    "id": "saudska-arabie",
+    "type": "country",
+    "name": "Saúdská Arábie",
+    "country": "Saúdská Arábie",
+    "countryCode": "SAU",
+    "lat": 24,
+    "lng": 45,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: saúdský rijál. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 35 mil. obyvatel, hlavní město Rijád."
+      }
+    ]
+  },
+  {
+    "id": "mongolsko",
+    "type": "country",
+    "name": "Mongolsko",
+    "country": "Mongolsko",
+    "countryCode": "MNG",
+    "lat": 46.9,
+    "lng": 103.8,
+    "difficulty": "hard",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: mongolština. Měna: tugrik. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 3,5 mil. obyvatel, hlavní město Ulánbátar."
+      }
+    ]
+  },
+  {
+    "id": "nepal",
+    "type": "country",
+    "name": "Nepál",
+    "country": "Nepál",
+    "countryCode": "NPL",
+    "lat": 28.4,
+    "lng": 84.1,
+    "difficulty": "hard",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: nepálština. Měna: nepálská rupie. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Asie, přibližně 30 mil. obyvatel, hlavní město Káthmándú."
+      }
+    ]
+  }
+]
