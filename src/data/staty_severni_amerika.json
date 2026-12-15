@@ -1,0 +1,114 @@
+[
+  {
+    "id": "usa",
+    "type": "country",
+    "name": "USA",
+    "country": "USA",
+    "countryCode": "USA",
+    "lat": 39.8,
+    "lng": -98.6,
+    "difficulty": "easy",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina (de facto). Měna: americký dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 335 mil. obyvatel, hlavní město Washington, D.C."
+      }
+    ]
+  },
+  {
+    "id": "kanada",
+    "type": "country",
+    "name": "Kanada",
+    "country": "Kanada",
+    "countryCode": "CAN",
+    "lat": 56,
+    "lng": -106,
+    "difficulty": "easy",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina a francouzština. Měna: kanadský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 40 mil. obyvatel, hlavní město Ottawa."
+      }
+    ]
+  },
+  {
+    "id": "mexiko",
+    "type": "country",
+    "name": "Mexiko",
+    "country": "Mexiko",
+    "countryCode": "MEX",
+    "lat": 23.6,
+    "lng": -102.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: mexické peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika, přibližně 128 mil. obyvatel, hlavní město Ciudad de México."
+      }
+    ]
+  },
+  {
+    "id": "kuba",
+    "type": "country",
+    "name": "Kuba",
+    "country": "Kuba",
+    "countryCode": "CUB",
+    "lat": 21.5,
+    "lng": -79.5,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: kubánské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Severní Amerika (Karibik), přibližně 11 mil. obyvatel, hlavní město Havana."
+      }
+    ]
+  }
+]
