@@ -1,0 +1,86 @@
+[
+  {
+    "id": "argentina",
+    "type": "country",
+    "name": "Argentina",
+    "country": "Argentina",
+    "countryCode": "ARG",
+    "lat": -38.4,
+    "lng": -63.6,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: argentinské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 46 mil. obyvatel, hlavní město Buenos Aires."
+      }
+    ]
+  },
+  {
+    "id": "peru",
+    "type": "country",
+    "name": "Peru",
+    "country": "Peru",
+    "countryCode": "PER",
+    "lat": -9.2,
+    "lng": -75,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština, kečuánština, ajmarština. Měna: peruánský sol. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 34 mil. obyvatel, hlavní město Lima."
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "type": "country",
+    "name": "Chile",
+    "country": "Chile",
+    "countryCode": "CHL",
+    "lat": -35.7,
+    "lng": -71.5,
+    "difficulty": "hard",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: španělština. Měna: chilské peso. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Jižní Amerika, přibližně 19,6 mil. obyvatel, hlavní město Santiago."
+      }
+    ]
+  }
+]
