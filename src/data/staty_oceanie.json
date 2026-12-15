@@ -1,0 +1,58 @@
+[
+  {
+    "id": "australie",
+    "type": "country",
+    "name": "Austrálie",
+    "country": "Austrálie",
+    "countryCode": "AUS",
+    "lat": -25.3,
+    "lng": 133.8,
+    "difficulty": "easy",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina. Měna: australský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 26,5 mil. obyvatel, hlavní město Canberra."
+      }
+    ]
+  },
+  {
+    "id": "novy-zeland",
+    "type": "country",
+    "name": "Nový Zéland",
+    "country": "Nový Zéland",
+    "countryCode": "NZL",
+    "lat": -41,
+    "lng": 174,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina, maorština, novozélandská znaková řeč. Měna: novozélandský dolar. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Oceánie, přibližně 5,2 mil. obyvatel, hlavní město Wellington."
+      }
+    ]
+  }
+]
