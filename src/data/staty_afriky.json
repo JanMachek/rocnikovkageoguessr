@@ -1,0 +1,170 @@
+[
+  {
+    "id": "egypt",
+    "type": "country",
+    "name": "Egypt",
+    "country": "Egypt",
+    "countryCode": "EGY",
+    "lat": 26,
+    "lng": 30,
+    "difficulty": "easy",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština. Měna: egyptská libra. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika (Sinajský poloostrov leží v Asii), přibližně 112 mil. obyvatel, hlavní město Káhira."
+      }
+    ]
+  },
+  {
+    "id": "jar",
+    "type": "country",
+    "name": "Jihoafrická republika",
+    "country": "Jihoafrická republika",
+    "countryCode": "ZAF",
+    "lat": -29,
+    "lng": 24,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: 12 úředních jazyků, např. angličtina, afrikánština, zulština. Měna: jihoafrický rand. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 60 mil. obyvatel, hlavní město Pretoria."
+      }
+    ]
+  },
+  {
+    "id": "kena",
+    "type": "country",
+    "name": "Keňa",
+    "country": "Keňa",
+    "countryCode": "KEN",
+    "lat": 0.5,
+    "lng": 38,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vlevo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: svahilština a angličtina. Měna: keňský šilink. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 55 mil. obyvatel, hlavní město Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "maroko",
+    "type": "country",
+    "name": "Maroko",
+    "country": "Maroko",
+    "countryCode": "MAR",
+    "lat": 31.8,
+    "lng": -7,
+    "difficulty": "medium",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: arabština a berberština (amazigština). Měna: marocký dirham. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 37 mil. obyvatel, hlavní město Rabat."
+      }
+    ]
+  },
+  {
+    "id": "madagaskar",
+    "type": "country",
+    "name": "Madagaskar",
+    "country": "Madagaskar",
+    "countryCode": "MDG",
+    "lat": -19,
+    "lng": 47,
+    "difficulty": "hard",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: malgaština a francouzština. Měna: ariary. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 30 mil. obyvatel, hlavní město Antananarivo."
+      }
+    ]
+  },
+  {
+    "id": "nigerie",
+    "type": "country",
+    "name": "Nigérie",
+    "country": "Nigérie",
+    "countryCode": "NGA",
+    "lat": 9.1,
+    "lng": 8.7,
+    "difficulty": "hard",
+    "clues": [
+      {
+        "level": 1,
+        "text": "DOPLNIT: krátký popis krajiny (a vyplnit mediaType, mediaUrl a mediaCredit u fotky nebo zvuku)"
+      },
+      {
+        "level": 2,
+        "text": "Klima: DOPLNIT. Auta jezdí vpravo."
+      },
+      {
+        "level": 3,
+        "text": "Jazyk: angličtina (úřední), hausa, jorubština, igboština. Měna: nigerijská naira. Vlajka: DOPLNIT (popis vlajky)."
+      },
+      {
+        "level": 4,
+        "text": "Afrika, přibližně 224 mil. obyvatel, hlavní město Abuja."
+      }
+    ]
+  }
+]
